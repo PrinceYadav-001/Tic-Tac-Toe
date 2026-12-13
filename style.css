@@ -9,7 +9,7 @@
 }
 
 :root {
-    font-size:3em;
+    font-size:4em;
 }
 
 body {
@@ -25,7 +25,7 @@ body {
 }
 
 .title {
-    margin: 20px 0px;
+    margin: 30px 0px;
 }
 
 button, input, select, textarea {
@@ -34,8 +34,8 @@ button, input, select, textarea {
 
 .board {
     display: grid;
-    grid-template-columns: repeat(3, 120px);
-    grid-template-rows: repeat(3, 120px);
+    grid-template-columns: repeat(3, 140px);
+    grid-template-rows: repeat(3, 140px);
 }
 
 .cell {
@@ -44,10 +44,11 @@ button, input, select, textarea {
     background-color: aliceblue;
     border: solid 2px black;
     font-size: 1.2rem;
+    cursor: pointer;
 }
 
 .winner {
     text-decoration: underline;
-    margin: 20px 0px;
+    margin-top: 30px;
     color : whitesmoke;
 }

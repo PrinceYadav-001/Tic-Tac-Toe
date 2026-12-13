@@ -2,7 +2,7 @@
 
 This is a browser-based Tic Tac Toe game.
 
-Live Preview : https://princeyadav-001.github.io/SimpleLibrary/Tic-Tac-Toe
+Live Preview : https://princeyadav-001.github.io/Tic-Tac-Toe/
 
 Learnings:
 1. Module Pattern
