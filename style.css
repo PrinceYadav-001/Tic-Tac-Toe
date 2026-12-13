@@ -1,3 +1,53 @@
+@font-face {
+  font-family: tokyo-matcha;
+  src: url(./TokyoMatcha.woff2);
+}
+
+@font-face {
+    font-family: melons;
+    src: url(./Melons.woff2);
+}
+
+:root {
+    font-size:3em;
+}
+
 body {
+    font-family: melons, sans-serif;
     background-color: #303f30;
+    color:aliceblue;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.title {
+    margin: 20px 0px;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 120px);
+    grid-template-rows: repeat(3, 120px);
+}
+
+.cell {
+    color:black;
+    font-family: tokyo-matcha, sans-serif;
+    background-color: aliceblue;
+    border: solid 2px black;
+    font-size: 1.2rem;
+}
+
+.winner {
+    text-decoration: underline;
+    margin: 20px 0px;
+    color : whitesmoke;
 }
